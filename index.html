@@ -1,0 +1,1781 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Go Garage – Garage automobile à Choisy-le-Roi | Réparation & Entretien toutes marques</title>
+
+  <!-- SEO Meta -->
+  <meta name="description" content="Go Garage, votre garage de confiance à Choisy-le-Roi (94600). Réparation, entretien et diagnostic toutes marques. Note 4,9/5 sur Google. Devis gratuit, prix transparents." />
+  <meta name="keywords" content="garage automobile Choisy-le-Roi, réparation voiture 94, entretien auto Val-de-Marne, vidange, freinage, distribution, diagnostic" />
+  <meta name="author" content="Go Garage" />
+  <link rel="canonical" href="https://www.go-garage.fr/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="business.business" />
+  <meta property="og:title" content="Go Garage – Votre garage de confiance à Choisy-le-Roi" />
+  <meta property="og:description" content="Réparation, entretien et diagnostic toutes marques. 4,9/5 sur Google – Plus de 132 avis clients." />
+  <meta property="og:url" content="https://www.go-garage.fr/" />
+  <meta property="og:image" content="https://www.go-garage.fr/og-image.jpg" />
+  <meta property="og:locale" content="fr_FR" />
+
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Go Garage",
+    "image": "https://www.go-garage.fr/og-image.jpg",
+    "url": "https://www.go-garage.fr",
+    "telephone": "+33610075445",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 bis Rue Mirabeau",
+      "addressLocality": "Choisy-le-Roi",
+      "postalCode": "94600",
+      "addressCountry": "FR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.763,
+      "longitude": 2.4115
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "132"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "08:30",
+        "closes": "18:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "13:00"
+      }
+    ],
+    "priceRange": "€€"
+  }
+  </script>
+
+  <!-- FAQ Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Travaillez-vous sur toutes les marques de voitures ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Oui, Go Garage intervient sur toutes les marques, toutes les motorisations — essence, diesel, hybride. Pas de limitation constructeur."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dois-je prendre rendez-vous à l'avance ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "C'est conseillé pour éviter l'attente, mais nous faisons notre possible pour accueillir les urgences le jour même. Appelez-nous au 06 10 07 54 45."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Fournissez-vous un devis avant de commencer les travaux ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Toujours. Aucun travail n'est engagé sans votre accord sur le devis. Nous vous expliquons clairement ce qui doit être fait et pourquoi."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Où se situe le garage ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Go Garage est situé au 2 bis Rue Mirabeau, 94600 Choisy-le-Roi, facilement accessible en voiture depuis Vitry, Alfortville ou Ivry-sur-Seine."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ─── Reset & Base ─── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black:       #0A0A0A;
+      --gray-dark:   #3D3D3D;
+      --gray-mid:    #888888;
+      --gray-light:  #F5F5F5;
+      --white:       #FFFFFF;
+      --red:         #D62828;
+      --red-dark:    #B01E1E;
+      --border:      #E8E8E8;
+
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body:    'Inter', system-ui, sans-serif;
+
+      --max-w:  1200px;
+      --px:     clamp(1.25rem, 5vw, 3rem);
+
+      --ease:   cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--black);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ─── Utilities ─── */
+    .container {
+      max-width: var(--max-w);
+      margin-inline: auto;
+      padding-inline: var(--px);
+    }
+
+    .section-label {
+      font-family: var(--font-body);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 1rem;
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ─── Top Banner ─── */
+    #top-banner {
+      background: var(--black);
+      color: var(--white);
+      text-align: center;
+      padding: 0.55rem var(--px);
+      font-size: 0.8rem;
+      font-weight: 400;
+      letter-spacing: 0.03em;
+    }
+    #top-banner span { color: #F5C518; margin-right: 0.3rem; }
+
+    /* ─── Navigation ─── */
+    #nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow 0.3s;
+    }
+    #nav.scrolled { box-shadow: 0 2px 24px rgba(0,0,0,0.07); }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 2rem;
+    }
+
+    .nav-logo {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.4rem;
+      letter-spacing: -0.02em;
+      color: var(--black);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .nav-logo-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--red);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--gray-dark);
+      letter-spacing: 0.02em;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--black); }
+
+    .nav-cta {
+      background: var(--red);
+      color: var(--white) !important;
+      padding: 0.55rem 1.2rem;
+      border-radius: 4px;
+      font-size: 0.82rem !important;
+      font-weight: 600 !important;
+      letter-spacing: 0.04em !important;
+      transition: background 0.2s !important;
+    }
+    .nav-cta:hover { background: var(--red-dark) !important; color: var(--white) !important; }
+
+    .nav-burger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 4px;
+    }
+    .nav-burger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--black);
+      border-radius: 2px;
+      transition: 0.3s;
+    }
+
+    /* ─── Hero ─── */
+    #hero {
+      position: relative;
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(to right, rgba(10,10,10,0.82) 0%, rgba(10,10,10,0.5) 55%, rgba(10,10,10,0.2) 100%),
+        url('https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=1800&q=80&auto=format&fit=crop') center/cover no-repeat;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 680px;
+      padding-block: 6rem;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      padding: 0.4rem 0.9rem;
+      border-radius: 100px;
+      margin-bottom: 2rem;
+    }
+    .hero-badge-stars { color: #F5C518; }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5.5vw, 4rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.4rem;
+    }
+    .hero-title em {
+      font-style: normal;
+      color: #fff;
+      position: relative;
+    }
+    .hero-title em::after {
+      content: '';
+      position: absolute;
+      bottom: 4px;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--red);
+      border-radius: 2px;
+    }
+
+    .hero-sub {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,0.78);
+      font-weight: 300;
+      line-height: 1.7;
+      margin-bottom: 2.5rem;
+      max-width: 520px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--red);
+      color: var(--white);
+      padding: 0.9rem 2rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: 4px;
+      letter-spacing: 0.03em;
+      transition: background 0.2s, transform 0.15s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-primary:hover { background: var(--red-dark); transform: translateY(-1px); }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      padding: 0.9rem 2rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+      border-radius: 4px;
+      letter-spacing: 0.03em;
+      border: 1px solid rgba(255,255,255,0.4);
+      transition: border-color 0.2s, background 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      cursor: pointer;
+    }
+    .btn-outline:hover { border-color: rgba(255,255,255,0.8); background: rgba(255,255,255,0.06); }
+
+    /* ─── Why Us ─── */
+    #why {
+      padding-block: clamp(4rem, 8vw, 7rem);
+      background: var(--white);
+    }
+
+    .why-header {
+      margin-bottom: 3.5rem;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5px;
+      background: var(--border);
+      border: 1px solid var(--border);
+    }
+
+    .why-card {
+      background: var(--white);
+      padding: 2.5rem 2rem;
+      transition: background 0.2s;
+    }
+    .why-card:hover { background: var(--gray-light); }
+
+    .why-icon {
+      width: 40px;
+      height: 40px;
+      margin-bottom: 1.4rem;
+      color: var(--red);
+    }
+
+    .why-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+      letter-spacing: -0.01em;
+    }
+
+    .why-card p {
+      font-size: 0.88rem;
+      color: var(--gray-dark);
+      line-height: 1.65;
+    }
+
+    /* ─── Services ─── */
+    #services {
+      padding-block: clamp(4rem, 8vw, 7rem);
+      background: var(--gray-light);
+    }
+
+    .services-header {
+      margin-bottom: 3.5rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+
+    .service-card {
+      background: var(--white);
+      border-radius: 6px;
+      padding: 1.8rem;
+      border: 1px solid var(--border);
+      transition: box-shadow 0.25s, transform 0.25s;
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+    .service-card:hover {
+      box-shadow: 0 6px 32px rgba(0,0,0,0.07);
+      transform: translateY(-2px);
+    }
+
+    .service-icon-wrap {
+      width: 42px;
+      height: 42px;
+      background: #FEF0F0;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--red);
+    }
+
+    .service-card h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+      letter-spacing: -0.01em;
+    }
+    .service-card p {
+      font-size: 0.82rem;
+      color: var(--gray-mid);
+      line-height: 1.55;
+    }
+
+    /* ─── Stats / Engagement ─── */
+    #engagement {
+      padding-block: clamp(4rem, 8vw, 7rem);
+      background: var(--black);
+      color: var(--white);
+    }
+
+    .engagement-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .engagement-text h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 1.2rem;
+    }
+
+    .engagement-text p {
+      color: rgba(255,255,255,0.6);
+      font-size: 0.95rem;
+      line-height: 1.75;
+      max-width: 400px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .stat-item {
+      border-left: 2px solid var(--red);
+      padding-left: 1.4rem;
+    }
+
+    .stat-number {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1;
+      margin-bottom: 0.4rem;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.5);
+      font-weight: 400;
+      line-height: 1.4;
+      letter-spacing: 0.02em;
+    }
+
+    /* ─── Avis clients ─── */
+    #avis {
+      padding-block: clamp(4rem, 8vw, 7rem);
+      background: var(--white);
+    }
+
+    .avis-header {
+      margin-bottom: 3.5rem;
+    }
+
+    .avis-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .avis-card {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2rem;
+      position: relative;
+    }
+
+    .avis-stars {
+      color: #F5C518;
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      margin-bottom: 1rem;
+    }
+
+    .avis-text {
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: var(--gray-dark);
+      font-style: italic;
+      margin-bottom: 1.4rem;
+    }
+
+    .avis-author {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--gray-mid);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .avis-author::before {
+      content: '';
+      display: block;
+      width: 20px;
+      height: 2px;
+      background: var(--red);
+      flex-shrink: 0;
+    }
+
+    .google-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--gray-light);
+      padding: 0.35rem 0.75rem;
+      border-radius: 4px;
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--gray-dark);
+      margin-top: 3rem;
+    }
+
+    /* ─── À propos ─── */
+    #about {
+      padding-block: clamp(4rem, 8vw, 7rem);
+      background: var(--gray-light);
+    }
+
+    .about-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .about-image-wrap {
+      position: relative;
+      border-radius: 6px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+    }
+
+    .about-image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-image-accent {
+      position: absolute;
+      top: -12px;
+      left: -12px;
+      width: 80px;
+      height: 80px;
+      border: 3px solid var(--red);
+      border-radius: 4px;
+      z-index: 0;
+    }
+
+    .about-content { max-width: 540px; }
+
+    .about-content h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 1.4rem;
+    }
+
+    .about-content p {
+      font-size: 0.95rem;
+      color: var(--gray-dark);
+      line-height: 1.8;
+      margin-bottom: 1rem;
+    }
+
+    .about-values {
+      list-style: none;
+      margin-top: 1.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .about-values li {
+      font-size: 0.88rem;
+      color: var(--gray-dark);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .about-values li::before {
+      content: '';
+      width: 5px;
+      height: 5px;
+      background: var(--red);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    /* ─── FAQ ─── */
+    #faq {
+      padding-block: clamp(4rem, 8vw, 7rem);
+      background: var(--white);
+    }
+
+    .faq-header { margin-bottom: 3rem; }
+
+    .faq-list {
+      max-width: 760px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 1.4rem 0;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--black);
+      transition: color 0.2s;
+    }
+    .faq-question:hover { color: var(--red); }
+
+    .faq-arrow {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      color: var(--red);
+      transition: transform 0.3s var(--ease);
+    }
+    .faq-item.open .faq-arrow { transform: rotate(180deg); }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s var(--ease), padding 0.3s;
+    }
+    .faq-item.open .faq-answer { max-height: 200px; }
+
+    .faq-answer p {
+      padding-bottom: 1.4rem;
+      font-size: 0.9rem;
+      color: var(--gray-dark);
+      line-height: 1.75;
+    }
+
+    /* ─── RDV Form ─── */
+    #rdv {
+      padding-block: clamp(4rem, 8vw, 7rem);
+      background: var(--gray-light);
+    }
+
+    .rdv-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: start;
+    }
+
+    .rdv-text h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    .rdv-text p {
+      font-size: 0.92rem;
+      color: var(--gray-dark);
+      line-height: 1.75;
+      margin-bottom: 2rem;
+    }
+
+    .rdv-contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-size: 0.9rem;
+      margin-bottom: 0.9rem;
+      color: var(--gray-dark);
+    }
+    .rdv-contact-icon {
+      width: 36px;
+      height: 36px;
+      background: #FEF0F0;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--red);
+      flex-shrink: 0;
+    }
+
+    .form-group {
+      margin-bottom: 1.1rem;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--gray-dark);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 0.75rem 1rem;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      color: var(--black);
+      transition: border-color 0.2s;
+      outline: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--red);
+    }
+    .form-group textarea { resize: vertical; min-height: 100px; }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+    .form-submit {
+      width: 100%;
+      margin-top: 0.5rem;
+    }
+
+    .form-note {
+      font-size: 0.76rem;
+      color: var(--gray-mid);
+      margin-top: 0.8rem;
+      line-height: 1.5;
+    }
+
+    /* ─── Contact ─── */
+    #contact {
+      padding-block: clamp(4rem, 8vw, 7rem);
+      background: var(--white);
+    }
+
+    .contact-inner {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .contact-info h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 2.5vw, 2rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 2rem;
+    }
+
+    .contact-detail {
+      margin-bottom: 1.6rem;
+    }
+    .contact-detail-label {
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gray-mid);
+      margin-bottom: 0.3rem;
+    }
+    .contact-detail-value {
+      font-size: 0.95rem;
+      color: var(--black);
+      line-height: 1.6;
+    }
+    .contact-detail-value a:hover { color: var(--red); }
+
+    .horaires-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+    .horaire-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      color: var(--gray-dark);
+      padding: 0.3rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .horaire-row:last-child { border: none; }
+    .horaire-day { font-weight: 500; }
+    .horaire-closed { color: var(--gray-mid); }
+
+    .contact-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      margin-top: 2rem;
+    }
+    .contact-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      padding: 0.85rem 1.5rem;
+      border-radius: 4px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      transition: background 0.2s, transform 0.15s;
+      cursor: pointer;
+      border: none;
+      width: 100%;
+      text-align: center;
+    }
+    .contact-btn:hover { transform: translateY(-1px); }
+    .contact-btn-call { background: var(--red); color: var(--white); }
+    .contact-btn-call:hover { background: var(--red-dark); }
+    .contact-btn-maps { background: var(--black); color: var(--white); }
+    .contact-btn-maps:hover { background: #2a2a2a; }
+    .contact-btn-wa { background: #25D366; color: var(--white); }
+    .contact-btn-wa:hover { background: #1ebe5d; }
+
+    .map-embed {
+      border-radius: 6px;
+      overflow: hidden;
+      height: 420px;
+      border: 1px solid var(--border);
+    }
+    .map-embed iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* ─── Footer ─── */
+    #footer {
+      background: var(--black);
+      color: rgba(255,255,255,0.5);
+      padding-block: 2.5rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.8rem;
+    }
+
+    .footer-logo {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--white);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+    .footer-links a { transition: color 0.2s; }
+    .footer-links a:hover { color: var(--white); }
+
+    /* ─── Mobile CTA bar ─── */
+    #mobile-cta {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 90;
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      padding: 0.75rem 1.25rem;
+      gap: 0.75rem;
+      box-shadow: 0 -4px 20px rgba(0,0,0,0.1);
+    }
+
+    .mobile-cta-btn {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.8rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+    .mobile-cta-btn:hover { opacity: 0.88; }
+    .mcb-call { background: var(--red); color: var(--white); }
+    .mcb-rdv { background: var(--black); color: var(--white); }
+
+    /* ─── WhatsApp float ─── */
+    #wa-float {
+      position: fixed;
+      bottom: 5.5rem;
+      right: 1.25rem;
+      z-index: 89;
+      width: 52px;
+      height: 52px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    #wa-float:hover { transform: scale(1.08); box-shadow: 0 6px 28px rgba(37,211,102,0.45); }
+    #wa-float svg { width: 26px; height: 26px; fill: white; }
+
+    /* ─── Section headings ─── */
+    .section-h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--black);
+    }
+    .section-h2-light { color: var(--white); }
+
+    .section-sub {
+      font-size: 0.95rem;
+      color: var(--gray-dark);
+      line-height: 1.7;
+      margin-top: 0.8rem;
+      max-width: 520px;
+    }
+
+    /* ─── Responsive ─── */
+    @media (max-width: 900px) {
+      .engagement-inner { grid-template-columns: 1fr; gap: 3rem; }
+      .about-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+      .rdv-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+      .contact-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+      .nav-links { display: none; }
+      .nav-burger { display: flex; }
+      #mobile-cta { display: flex; }
+      #wa-float { bottom: 5.5rem; }
+      body { padding-bottom: 72px; }
+    }
+
+    @media (max-width: 600px) {
+      .hero-actions { flex-direction: column; }
+      .btn-primary, .btn-outline { width: 100%; justify-content: center; }
+      .stats-grid { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+
+    /* Mobile nav menu */
+    #mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 99;
+      background: var(--white);
+      flex-direction: column;
+      padding: 2rem;
+      gap: 2rem;
+    }
+    #mobile-menu.open { display: flex; }
+    .mobile-menu-close {
+      align-self: flex-end;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.6rem;
+      color: var(--black);
+    }
+    .mobile-menu-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+    .mobile-menu-links li a {
+      display: block;
+      font-size: 1.2rem;
+      font-weight: 500;
+      padding: 1.1rem 0;
+      border-bottom: 1px solid var(--border);
+      color: var(--black);
+    }
+
+    /* Skip link for a11y */
+    .skip-link {
+      position: absolute;
+      top: -999px;
+      left: 0;
+      background: var(--red);
+      color: white;
+      padding: 0.5rem 1rem;
+      z-index: 9999;
+      font-size: 0.9rem;
+    }
+    .skip-link:focus { top: 0; }
+
+    /* Form success */
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 2rem;
+      background: #f0fff4;
+      border: 1px solid #b7f0c4;
+      border-radius: 6px;
+    }
+    .form-success.visible { display: block; }
+    .form-success p { font-size: 0.9rem; color: #1a7f3b; }
+  </style>
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Aller au contenu principal</a>
+
+  <!-- ─── Top Banner ─── -->
+  <div id="top-banner" role="banner" aria-label="Note Google">
+    <span aria-label="Étoile">★</span> 4,9/5 sur Google &nbsp;–&nbsp; Plus de 132 avis clients vérifiés
+  </div>
+
+  <!-- ─── Navigation ─── -->
+  <header>
+    <nav id="nav" aria-label="Navigation principale">
+      <div class="container nav-inner">
+        <a href="#hero" class="nav-logo" aria-label="Retour à l'accueil">
+          <span class="nav-logo-dot" aria-hidden="true"></span>
+          Go Garage
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="#services">Nos services</a></li>
+          <li><a href="#about">Le garage</a></li>
+          <li><a href="#avis">Avis clients</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#rdv" class="nav-cta">Prendre rendez-vous</a></li>
+        </ul>
+        <button class="nav-burger" id="burger-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu navigation">
+    <button class="mobile-menu-close" id="menu-close" aria-label="Fermer le menu">✕</button>
+    <ul class="mobile-menu-links" role="list">
+      <li><a href="#services" class="menu-link">Nos services</a></li>
+      <li><a href="#about" class="menu-link">Le garage</a></li>
+      <li><a href="#avis" class="menu-link">Avis clients</a></li>
+      <li><a href="#faq" class="menu-link">FAQ</a></li>
+      <li><a href="#contact" class="menu-link">Contact</a></li>
+    </ul>
+    <a href="tel:0610075445" class="btn-primary" style="justify-content:center;">
+      <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 8V5z"/></svg>
+      06 10 07 54 45
+    </a>
+  </div>
+
+  <main id="main">
+
+    <!-- ─── Hero ─── -->
+    <section id="hero" aria-label="Introduction">
+      <div class="hero-bg" aria-hidden="true" role="img" aria-label="Vue d'un atelier automobile propre et professionnel"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge" aria-label="Note Google 4,9 sur 5">
+            <span class="hero-badge-stars" aria-hidden="true">★★★★★</span>
+            4,9 / 5 sur Google · 132 avis
+          </div>
+          <h1 class="hero-title">
+            Votre garage de confiance<br>à <em>Choisy-le-Roi</em>
+          </h1>
+          <p class="hero-sub">
+            Réparation, entretien et diagnostic toutes marques. Un travail soigné, des prix clairs, et une équipe qui vous parle franchement.
+          </p>
+          <div class="hero-actions">
+            <a href="#rdv" class="btn-primary">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Prendre rendez-vous
+            </a>
+            <a href="tel:0610075445" class="btn-outline">
+              <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 8V5z"/></svg>
+              06 10 07 54 45
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Pourquoi nous ─── -->
+    <section id="why" aria-labelledby="why-title">
+      <div class="container">
+        <div class="why-header fade-in">
+          <p class="section-label">Pourquoi Go Garage</p>
+          <h2 id="why-title" class="section-h2">Ce qui fait la différence,<br>au quotidien.</h2>
+        </div>
+        <div class="why-grid" role="list">
+          <div class="why-card fade-in" role="listitem">
+            <svg class="why-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+            <h3>Professionnalisme</h3>
+            <p>Des techniciens formés, un atelier organisé, des réparations réalisées dans les règles de l'art. Sans compromis sur la qualité.</p>
+          </div>
+          <div class="why-card fade-in" role="listitem">
+            <svg class="why-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <h3>Prix transparents</h3>
+            <p>Devis détaillé avant chaque intervention. Aucune surprise à la caisse — vous savez exactement pour quoi vous payez.</p>
+          </div>
+          <div class="why-card fade-in" role="listitem">
+            <svg class="why-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            <h3>Réactivité</h3>
+            <p>On sait que votre voiture, c'est votre quotidien. On fait notre possible pour intervenir rapidement et vous rendre la route le plus vite possible.</p>
+          </div>
+          <div class="why-card fade-in" role="listitem">
+            <svg class="why-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            <h3>Garage de proximité</h3>
+            <p>Une équipe à taille humaine, accessible et à l'écoute. Ici, on se souvient de votre voiture d'une visite à l'autre.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Services ─── -->
+    <section id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="services-header fade-in">
+          <p class="section-label">Nos prestations</p>
+          <h2 id="services-title" class="section-h2">Toutes marques,<br>toutes interventions.</h2>
+          <p class="section-sub">Du simple entretien à la réparation complexe, nous prenons en charge votre véhicule avec le même soin.</p>
+        </div>
+        <div class="services-grid" role="list">
+
+          <article class="service-card fade-in" role="listitem">
+            <div class="service-icon-wrap" aria-hidden="true">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="M12 2a10 10 0 1010 10A10 10 0 0012 2zm0 18a8 8 0 118-8 8 8 0 01-8 8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <div>
+              <h3>Révision constructeur</h3>
+              <p>Respect du plan d'entretien préconisé, carnet de révision tamponné.</p>
+            </div>
+          </article>
+
+          <article class="service-card fade-in" role="listitem">
+            <div class="service-icon-wrap" aria-hidden="true">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="M19 3H5a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2z"/><path d="M3 14h18M3 18h18"/></svg>
+            </div>
+            <div>
+              <h3>Vidange</h3>
+              <p>Huile et filtre adaptés à votre moteur, sans approximation.</p>
+            </div>
+          </article>
+
+          <article class="service-card fade-in" role="listitem">
+            <div class="service-icon-wrap" aria-hidden="true">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <h3>Freinage</h3>
+              <p>Plaquettes, disques, étriers — diagnostic précis avant toute intervention.</p>
+            </div>
+          </article>
+
+          <article class="service-card fade-in" role="listitem">
+            <div class="service-icon-wrap" aria-hidden="true">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16M4 12h16M4 20h16"/></svg>
+            </div>
+            <div>
+              <h3>Distribution</h3>
+              <p>Remplacement de la courroie ou de la chaîne selon les intervalles constructeur.</p>
+            </div>
+          </article>
+
+          <article class="service-card fade-in" role="listitem">
+            <div class="service-icon-wrap" aria-hidden="true">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            </div>
+            <div>
+              <h3>Embrayage</h3>
+              <p>Détection de l'usure, remplacement complet avec pièces de qualité.</p>
+            </div>
+          </article>
+
+          <article class="service-card fade-in" role="listitem">
+            <div class="service-icon-wrap" aria-hidden="true">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
+            </div>
+            <div>
+              <h3>Diagnostic électronique</h3>
+              <p>Lecture des codes défaut, identification des pannes cachées.</p>
+            </div>
+          </article>
+
+          <article class="service-card fade-in" role="listitem">
+            <div class="service-icon-wrap" aria-hidden="true">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="19" r="2"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><path d="M5 7v8a7 7 0 007 7M19 7v8"/></svg>
+            </div>
+            <div>
+              <h3>Pneumatiques</h3>
+              <p>Montage, équilibrage, parallélisme — toutes dimensions en stock.</p>
+            </div>
+          </article>
+
+          <article class="service-card fade-in" role="listitem">
+            <div class="service-icon-wrap" aria-hidden="true">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="M12 3v1m0 16v1M4.22 4.22l.707.707m12.727 12.727l.707.707M3 12h1m16 0h1M4.927 19.073l.707-.707M18.366 4.634l.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z"/></svg>
+            </div>
+            <div>
+              <h3>Climatisation</h3>
+              <p>Recharge, détection de fuite, désinfection de circuit.</p>
+            </div>
+          </article>
+
+          <article class="service-card fade-in" role="listitem">
+            <div class="service-icon-wrap" aria-hidden="true">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="11" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>
+            </div>
+            <div>
+              <h3>Batterie</h3>
+              <p>Test de charge, remplacement et recyclage de l'ancienne batterie.</p>
+            </div>
+          </article>
+
+          <article class="service-card fade-in" role="listitem">
+            <div class="service-icon-wrap" aria-hidden="true">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div>
+              <h3>Pré-contrôle technique</h3>
+              <p>On prépare votre véhicule pour qu'il passe le contrôle sans mauvaise surprise.</p>
+            </div>
+          </article>
+
+          <article class="service-card fade-in" role="listitem">
+            <div class="service-icon-wrap" aria-hidden="true">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+            </div>
+            <div>
+              <h3>Recherche de panne</h3>
+              <p>Méthodologie rigoureuse pour identifier l'origine exacte du problème.</p>
+            </div>
+          </article>
+
+          <article class="service-card fade-in" role="listitem">
+            <div class="service-icon-wrap" aria-hidden="true">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <div>
+              <h3>Entretien toutes marques</h3>
+              <p>Essence, diesel, hybride — aucune restriction constructeur.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Engagement / Stats ─── -->
+    <section id="engagement" aria-labelledby="engagement-title">
+      <div class="container">
+        <div class="engagement-inner">
+          <div class="engagement-text fade-in">
+            <p class="section-label" style="color:rgba(255,255,255,0.45)">Notre engagement</p>
+            <h2 id="engagement-title" class="section-h2 section-h2-light">Un garage qui répond<br>de son travail.</h2>
+            <p>Chaque intervention est traitée avec la même attention, que ce soit pour une vidange ou une révision complète. Ce que vous confient nos clients, on le prend à cœur.</p>
+          </div>
+          <div class="stats-grid fade-in" role="list">
+            <div class="stat-item" role="listitem">
+              <div class="stat-number" aria-label="Plus de 132 avis Google">132<span aria-hidden="true">+</span></div>
+              <div class="stat-label">Avis Google vérifiés</div>
+            </div>
+            <div class="stat-item" role="listitem">
+              <div class="stat-number" aria-label="Note 4,9 sur 5">4,9<span aria-hidden="true" style="font-size:1.2rem">★</span></div>
+              <div class="stat-label">Note moyenne</div>
+            </div>
+            <div class="stat-item" role="listitem">
+              <div class="stat-number">100<span aria-hidden="true" style="font-size:1.4rem">%</span></div>
+              <div class="stat-label">Devis transparent avant intervention</div>
+            </div>
+            <div class="stat-item" role="listitem">
+              <div class="stat-number" style="font-size:clamp(1.2rem, 2.5vw, 1.7rem); line-height:1.3">Toutes<br>marques</div>
+              <div class="stat-label">Essence, diesel, hybride</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Avis clients ─── -->
+    <section id="avis" aria-labelledby="avis-title">
+      <div class="container">
+        <div class="avis-header fade-in">
+          <p class="section-label">Ce que disent nos clients</p>
+          <h2 id="avis-title" class="section-h2">La confiance,<br>c'est eux qui en parlent.</h2>
+        </div>
+        <div class="avis-grid" role="list">
+          <article class="avis-card fade-in" role="listitem" aria-label="Avis client">
+            <div class="avis-stars" aria-label="5 étoiles sur 5" role="img">★★★★★</div>
+            <p class="avis-text">"Intervention très rapide, accueil chaleureux, travail soigné. Une excellente expérience que je recommande sans hésiter."</p>
+            <div class="avis-author" aria-label="Client Google">Client Google</div>
+          </article>
+          <article class="avis-card fade-in" role="listitem" aria-label="Avis client">
+            <div class="avis-stars" aria-label="5 étoiles sur 5" role="img">★★★★★</div>
+            <p class="avis-text">"Garage honnête, professionnel et très à l'écoute. On nous explique clairement ce qui est fait et pourquoi. Je recommande."</p>
+            <div class="avis-author" aria-label="Client Google">Client Google</div>
+          </article>
+          <article class="avis-card fade-in" role="listitem" aria-label="Avis client">
+            <div class="avis-stars" aria-label="5 étoiles sur 5" role="img">★★★★★</div>
+            <p class="avis-text">"Une équipe sérieuse qui respecte ses engagements et ses délais. La qualité du travail est là, et le rapport qualité-prix est vraiment bon."</p>
+            <div class="avis-author" aria-label="Client Google">Client Google</div>
+          </article>
+        </div>
+        <div class="fade-in" style="margin-top:2rem;">
+          <span class="google-badge" aria-label="Voir tous les avis sur Google">
+            <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            Voir les 132 avis sur Google Maps
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── À propos ─── -->
+    <section id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-inner">
+          <div class="about-image-wrap fade-in">
+            <span class="about-image-accent" aria-hidden="true"></span>
+            <img
+              src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?w=900&q=80&auto=format&fit=crop"
+              alt="Mécanicien au travail dans l'atelier Go Garage à Choisy-le-Roi"
+              loading="lazy"
+              width="900"
+              height="675"
+            />
+          </div>
+          <div class="about-content fade-in">
+            <p class="section-label">À propos</p>
+            <h2 id="about-title">Un garage indépendant.<br>Une réputation construite client par client.</h2>
+            <p>Go Garage, c'est un atelier à taille humaine installé à Choisy-le-Roi, dans le Val-de-Marne. On travaille sans réseau de franchise, sans objectifs commerciaux imposés — juste une équipe qui aime le travail bien fait.</p>
+            <p>Ce qui nous tient à cœur, c'est simple : vous dire la vérité sur l'état de votre véhicule. Ni plus, ni moins. Si une réparation peut attendre, on vous le dit. Si elle est urgente, on vous l'explique clairement.</p>
+            <ul class="about-values" aria-label="Nos valeurs">
+              <li>Honnêteté et transparence sur les devis</li>
+              <li>Conseils sans pression commerciale</li>
+              <li>Respect des délais annoncés</li>
+              <li>Accueil chaleureux, relation de confiance</li>
+              <li>Travail soigné, pièces de qualité</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── FAQ ─── -->
+    <section id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="faq-header fade-in">
+          <p class="section-label">Questions fréquentes</p>
+          <h2 id="faq-title" class="section-h2">Ce qu'on nous<br>demande souvent.</h2>
+        </div>
+        <div class="faq-list fade-in" role="list">
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-1">
+              Travaillez-vous sur toutes les marques de voitures ?
+              <svg class="faq-arrow" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-1" role="region">
+              <p>Oui, Go Garage intervient sur toutes les marques, toutes les motorisations — essence, diesel, hybride. Pas de limitation constructeur.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2">
+              Dois-je prendre rendez-vous à l'avance ?
+              <svg class="faq-arrow" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-2" role="region">
+              <p>C'est conseillé pour éviter l'attente, mais nous faisons notre possible pour accueillir les urgences le jour même. Appelez-nous au 06 10 07 54 45 pour vérifier notre disponibilité.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-3">
+              Fournissez-vous un devis avant de commencer les travaux ?
+              <svg class="faq-arrow" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-3" role="region">
+              <p>Toujours. Aucun travail n'est engagé sans votre accord sur le devis. Nous vous expliquons clairement ce qui doit être fait et pourquoi — sans jargon.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-4">
+              Où se situe le garage exactement ?
+              <svg class="faq-arrow" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-4" role="region">
+              <p>Go Garage est situé au 2 bis Rue Mirabeau, 94600 Choisy-le-Roi, facilement accessible depuis Vitry-sur-Seine, Alfortville, Ivry ou Villeneuve-le-Roi.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-5">
+              Pouvez-vous effectuer la révision de ma voiture sous garantie constructeur ?
+              <svg class="faq-arrow" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-5" role="region">
+              <p>Oui. Un garage indépendant peut légalement effectuer les révisions constructeur sans annuler votre garantie, à condition d'utiliser des pièces de qualité équivalente et de tamponner le carnet d'entretien — ce que nous faisons systématiquement.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Rendez-vous ─── -->
+    <section id="rdv" aria-labelledby="rdv-title">
+      <div class="container">
+        <div class="rdv-inner">
+          <div class="rdv-text fade-in">
+            <p class="section-label">Prendre rendez-vous</p>
+            <h2 id="rdv-title">On s'occupe<br>du reste.</h2>
+            <p>Décrivez-nous votre besoin, on vous répond rapidement pour convenir d'un créneau. Pas de temps d'attente inutile.</p>
+            <div class="rdv-contact-item">
+              <div class="rdv-contact-icon" aria-hidden="true">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 8V5z"/></svg>
+              </div>
+              <div>
+                <div style="font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gray-mid);margin-bottom:.1rem">Téléphone direct</div>
+                <a href="tel:0610075445" style="font-weight:600;">06 10 07 54 45</a>
+              </div>
+            </div>
+            <div class="rdv-contact-item">
+              <div class="rdv-contact-icon" aria-hidden="true">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <div style="font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--gray-mid);margin-bottom:.1rem">Adresse</div>
+                2 bis Rue Mirabeau, 94600 Choisy-le-Roi
+              </div>
+            </div>
+          </div>
+          <div class="fade-in">
+            <form id="rdv-form" novalidate aria-label="Formulaire de rendez-vous">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="rdv-nom">Nom</label>
+                  <input type="text" id="rdv-nom" name="nom" placeholder="Votre nom" autocomplete="family-name" required />
+                </div>
+                <div class="form-group">
+                  <label for="rdv-tel">Téléphone</label>
+                  <input type="tel" id="rdv-tel" name="tel" placeholder="06 XX XX XX XX" autocomplete="tel" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="rdv-vehicule">Véhicule</label>
+                <input type="text" id="rdv-vehicule" name="vehicule" placeholder="Marque, modèle, année (ex : Peugeot 308, 2018)" />
+              </div>
+              <div class="form-group">
+                <label for="rdv-prestation">Prestation souhaitée</label>
+                <select id="rdv-prestation" name="prestation">
+                  <option value="">Sélectionnez une prestation</option>
+                  <option>Révision / Entretien</option>
+                  <option>Vidange</option>
+                  <option>Freinage</option>
+                  <option>Distribution</option>
+                  <option>Embrayage</option>
+                  <option>Diagnostic électronique</option>
+                  <option>Pneumatiques</option>
+                  <option>Climatisation</option>
+                  <option>Pré-contrôle technique</option>
+                  <option>Recherche de panne</option>
+                  <option>Autre</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="rdv-message">Détails complémentaires</label>
+                <textarea id="rdv-message" name="message" placeholder="Décrivez brièvement le problème ou la prestation..."></textarea>
+              </div>
+              <button type="submit" class="btn-primary form-submit">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2L15 22 11 13 2 9l20-7z"/></svg>
+                Envoyer ma demande
+              </button>
+              <p class="form-note">Nous vous répondons dans la journée, par téléphone ou WhatsApp.</p>
+            </form>
+            <div class="form-success" id="form-success" aria-live="polite">
+              <p><strong>Demande reçue ✓</strong><br>Nous vous recontactons rapidement pour confirmer votre créneau.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Contact ─── -->
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-inner">
+          <div class="fade-in">
+            <h2 id="contact-title" class="contact-info-h2" style="font-family:var(--font-display);font-size:clamp(1.6rem,2.5vw,2rem);font-weight:700;letter-spacing:-0.02em;margin-bottom:2rem;">Nous trouver</h2>
+
+            <div class="contact-detail">
+              <div class="contact-detail-label">Adresse</div>
+              <div class="contact-detail-value">2 bis Rue Mirabeau<br>94600 Choisy-le-Roi</div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail-label">Téléphone</div>
+              <div class="contact-detail-value"><a href="tel:0610075445">06 10 07 54 45</a></div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail-label">Horaires d'ouverture</div>
+              <div class="horaires-grid" role="list" aria-label="Horaires d'ouverture">
+                <div class="horaire-row" role="listitem"><span class="horaire-day">Lundi – Vendredi</span><span>08h30 – 18h30</span></div>
+                <div class="horaire-row" role="listitem"><span class="horaire-day">Samedi</span><span>09h00 – 13h00</span></div>
+                <div class="horaire-row" role="listitem"><span class="horaire-day">Dimanche</span><span class="horaire-closed">Fermé</span></div>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a href="tel:0610075445" class="contact-btn contact-btn-call" aria-label="Appeler Go Garage">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 8V5z"/></svg>
+                Appeler le garage
+              </a>
+              <a href="https://maps.google.com/?q=2+bis+Rue+Mirabeau+94600+Choisy-le-Roi" target="_blank" rel="noopener noreferrer" class="contact-btn contact-btn-maps" aria-label="Obtenir l'itinéraire vers Go Garage sur Google Maps">
+                <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                Obtenir l'itinéraire
+              </a>
+              <a href="https://wa.me/33610075445" target="_blank" rel="noopener noreferrer" class="contact-btn contact-btn-wa" aria-label="Contacter Go Garage sur WhatsApp">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="map-embed fade-in">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2628.8076!2d2.4115!3d48.763!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2s2+bis+Rue+Mirabeau%2C+94600+Choisy-le-Roi!5e0!3m2!1sfr!2sfr!4v1!5m2!1sfr!2sfr"
+              title="Localisation de Go Garage sur Google Maps"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+              aria-label="Carte Google Maps - Go Garage, 2 bis Rue Mirabeau, Choisy-le-Roi"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── Footer ─── -->
+  <footer id="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <span class="footer-logo">Go Garage</span>
+      <span>2 bis Rue Mirabeau, 94600 Choisy-le-Roi · <a href="tel:0610075445" style="color:rgba(255,255,255,0.5);transition:color .2s;" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,0.5)'">06 10 07 54 45</a></span>
+      <ul class="footer-links">
+        <li><a href="#" onclick="return false;">Mentions légales</a></li>
+        <li><a href="#" onclick="return false;">Politique de confidentialité</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- ─── Mobile CTA Bar ─── -->
+  <div id="mobile-cta" role="navigation" aria-label="Actions rapides mobile">
+    <a href="tel:0610075445" class="mobile-cta-btn mcb-call" aria-label="Appeler le garage">
+      <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 8V5z"/></svg>
+      Appeler
+    </a>
+    <a href="#rdv" class="mobile-cta-btn mcb-rdv" aria-label="Prendre rendez-vous">
+      <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      Rendez-vous
+    </a>
+  </div>
+
+  <!-- ─── WhatsApp Float ─── -->
+  <a
+    id="wa-float"
+    href="https://wa.me/33610075445"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contacter Go Garage par WhatsApp"
+    title="WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script>
+    // ─── Nav scroll shadow ───
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+
+    // ─── Mobile menu ───
+    const burgerBtn = document.getElementById('burger-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuClose = document.getElementById('menu-close');
+
+    function openMenu() {
+      mobileMenu.classList.add('open');
+      burgerBtn.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeMenu() {
+      mobileMenu.classList.remove('open');
+      burgerBtn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    burgerBtn.addEventListener('click', openMenu);
+    menuClose.addEventListener('click', closeMenu);
+    document.querySelectorAll('.menu-link').forEach(l => l.addEventListener('click', closeMenu));
+    mobileMenu.addEventListener('click', e => { if (e.target === mobileMenu) closeMenu(); });
+
+    // ─── Intersection Observer for fade-in ───
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          // Stagger children if parent is a grid
+          setTimeout(() => {
+            entry.target.classList.add('visible');
+          }, 80);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    // ─── FAQ accordion ───
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+
+        // Close all
+        document.querySelectorAll('.faq-item').forEach(i => {
+          i.classList.remove('open');
+          i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+
+        // Toggle current
+        if (!isOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // ─── Form submit ───
+    document.getElementById('rdv-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      this.style.display = 'none';
+      document.getElementById('form-success').classList.add('visible');
+    });
+
+    // ─── Reduced motion support ───
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('.fade-in').forEach(el => {
+        el.classList.add('visible');
+      });
+    }
+  </script>
+</body>
+</html>
